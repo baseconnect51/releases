@@ -1,12 +1,12 @@
 {
-  "version_code": 35,
-  "version_name": "1.4.3",
-  "apk_url": "https://github.com/baseconnect51/releases/releases/download/v1.4.3/BaseConnectApp.apk",
-  "apk_url_arm64": "https://github.com/baseconnect51/releases/releases/download/v1.4.3/BaseConnectApp_arm64-v8a.apk",
-  "apk_url_armeabi": "https://github.com/baseconnect51/releases/releases/download/v1.4.3/BaseConnectApp_armeabi-v7a.apk",
-  "sha256": "b8ca4f4a80c438c5e76ed5f73374064484a65ed207d2513f9975da9b2e22aaa2",
-  "sha256_arm64": "03178ff0e98ca36c04272eaa19d8baa7943fd764067f8d8893b13099035fa07d",
-  "sha256_armeabi": "2eb7f406bcba76487c6ff30cfd3f3564abccdb43ec08cb6deecfee31fe3f2985",
-  "release_notes": "v1.4.3: Telemetria nativa ativa (marca, modelo da TV, RAM e SO) e OTA inteligente por arquitetura (ARM64: ~35MB, ARMv7: ~32MB, Universal: ~109MB).",
-  "mandatory": false
+    "version_code":  2036,
+    "version_name":  "1.4.4",
+    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp.apk",
+    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp_arm64-v8a.apk",
+    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp_armeabi-v7a.apk",
+    "sha256":  "e6bb7a1998884f02d5e1a78266dca43aafb9d9f452cc183ed1fd49292d67814e",
+    "sha256_arm64":  "180edc0ed9316be81f3366b7a814aafcdf1ca93974c6944e4fe3651e1826ad1e",
+    "sha256_armeabi":  "3ee534dabfe53607803dd7b0f20598b2445632c2cd79031ea7372d4ecb11ee16",
+    "release_notes":  "Reproducao mais fluida em filmes e series (especialmente com fone/caixa Bluetooth), carregamento mais rapido em TVs LG, ajustes de layout e correcao nas atualizacoes automaticas.",
+    "mandatory":  false
 }

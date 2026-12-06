@@ -1,12 +1,12 @@
 {
-    "version_code":  2037,
-    "version_name":  "1.4.5",
-    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp.apk",
-    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp_arm64-v8a.apk",
-    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp_armeabi-v7a.apk",
-    "sha256":  "deb422b47f7f9603b5a5cc1e73ff41890d79f13c2c0b2c93255222d23ede6a56",
-    "sha256_arm64":  "d3aaf469e92b1a638707dda0273c0546f3ac5613cfade687d9cb327d3adb6054",
-    "sha256_armeabi":  "8e612c89dc2e94166d741267dd813b8960aa43bc3936a1a7045fe0a7f435182e",
-    "release_notes":  "Personalizacao de marca e atendimento, e melhorias gerais.",
+    "version_code":  2038,
+    "version_name":  "1.4.6",
+    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp.apk",
+    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp_arm64-v8a.apk",
+    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp_armeabi-v7a.apk",
+    "sha256":  "e53738ab0662c70ee99dc4c19f02835f92500c590d7012ef8b3acc3183613468",
+    "sha256_arm64":  "d811367543823be6269680e674b413889b0e1e53bed0dcae7505df254c32aaec",
+    "sha256_armeabi":  "dbc353add28d76fdc8eb1851a85918b15a7b3f32bdd6454a270367df303d368d",
+    "release_notes":  "Abertura mais rapida e aviso claro quando o servidor da lista estiver fora do ar.",
     "mandatory":  false
 }

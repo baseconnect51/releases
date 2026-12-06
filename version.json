@@ -1,12 +1,12 @@
 {
-    "version_code":  2036,
-    "version_name":  "1.4.4",
-    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp.apk",
-    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp_arm64-v8a.apk",
-    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.4/BaseConnectApp_armeabi-v7a.apk",
-    "sha256":  "e6bb7a1998884f02d5e1a78266dca43aafb9d9f452cc183ed1fd49292d67814e",
-    "sha256_arm64":  "180edc0ed9316be81f3366b7a814aafcdf1ca93974c6944e4fe3651e1826ad1e",
-    "sha256_armeabi":  "3ee534dabfe53607803dd7b0f20598b2445632c2cd79031ea7372d4ecb11ee16",
-    "release_notes":  "Reproducao mais fluida em filmes e series (especialmente com fone/caixa Bluetooth), carregamento mais rapido em TVs LG, ajustes de layout e correcao nas atualizacoes automaticas.",
+    "version_code":  2037,
+    "version_name":  "1.4.5",
+    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp.apk",
+    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp_arm64-v8a.apk",
+    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.5/BaseConnectApp_armeabi-v7a.apk",
+    "sha256":  "deb422b47f7f9603b5a5cc1e73ff41890d79f13c2c0b2c93255222d23ede6a56",
+    "sha256_arm64":  "d3aaf469e92b1a638707dda0273c0546f3ac5613cfade687d9cb327d3adb6054",
+    "sha256_armeabi":  "8e612c89dc2e94166d741267dd813b8960aa43bc3936a1a7045fe0a7f435182e",
+    "release_notes":  "Personalizacao de marca e atendimento, e melhorias gerais.",
     "mandatory":  false
 }

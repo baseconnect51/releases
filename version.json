@@ -8,5 +8,6 @@
     "sha256_arm64":  "d811367543823be6269680e674b413889b0e1e53bed0dcae7505df254c32aaec",
     "sha256_armeabi":  "dbc353add28d76fdc8eb1851a85918b15a7b3f32bdd6454a270367df303d368d",
     "release_notes":  "Abertura mais rapida e aviso claro quando o servidor da lista estiver fora do ar.",
-    "mandatory":  false
+    "mandatory":  false,
+    "windows_url":  "https://baseconnectapps.vercel.app/#downloads"
 }

@@ -1,13 +1,13 @@
 {
-    "version_code":  2038,
-    "version_name":  "1.4.6",
-    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp.apk",
-    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp_arm64-v8a.apk",
-    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.6/BaseConnectApp_armeabi-v7a.apk",
-    "sha256":  "e53738ab0662c70ee99dc4c19f02835f92500c590d7012ef8b3acc3183613468",
-    "sha256_arm64":  "d811367543823be6269680e674b413889b0e1e53bed0dcae7505df254c32aaec",
-    "sha256_armeabi":  "dbc353add28d76fdc8eb1851a85918b15a7b3f32bdd6454a270367df303d368d",
-    "release_notes":  "Abertura mais rapida e aviso claro quando o servidor da lista estiver fora do ar.",
+    "version_code":  2039,
+    "version_name":  "1.4.7",
+    "apk_url":  "https://github.com/baseconnect51/releases/releases/download/v1.4.7/BaseConnectApp.apk",
+    "apk_url_arm64":  "https://github.com/baseconnect51/releases/releases/download/v1.4.7/BaseConnectApp_arm64-v8a.apk",
+    "apk_url_armeabi":  "https://github.com/baseconnect51/releases/releases/download/v1.4.7/BaseConnectApp_armeabi-v7a.apk",
+    "sha256":  "add5dd812aba8a8f1af88d8dbf5c78f98ea094360d10e650f94db604ee3c24b2",
+    "sha256_arm64":  "1bf610f996c371c87296fd8ad079d8738723fb0afe96a2505d3d90d72d83fc36",
+    "sha256_armeabi":  "702bf44a770902bda39be9cec367b5b3bb67a0374490114f1037a816b1e3172f",
+    "release_notes":  "Continue de onde parou ou comece do inicio, series mais faceis de navegar e avanco e busca melhores no controle.",
     "mandatory":  false,
     "windows_url":  "https://baseconnectapps.vercel.app/#downloads"
 }
